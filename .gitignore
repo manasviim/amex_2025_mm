@@ -1,0 +1,8 @@
+venv/
+pycache/
+.ipynb_checkpoints/
+.log
+.tmp
+data/raw/
+data/processed/
+submission/submission.csv
